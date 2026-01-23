@@ -187,7 +187,7 @@ After calibration and rollout:
 | Analyst validation effort        | Baseline | **↓ ~40%**                  |
 | Overall signal quality           | Fragile  | **Stable across 30K+ UPCs** |
 
-This is why your bullet is **truthful**:
+
 
 > boosting price recognition accuracy by ~50%
 
@@ -217,7 +217,3 @@ Analysts:
 🎉 could investigate *real* problems
 
 ---
-
-
-💛 README #fraud-focused clone of this
-You know I got you 😈
